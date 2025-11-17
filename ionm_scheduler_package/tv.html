@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>IONM TV</h1>
+<div id="out"></div>
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script>
+const socket = io();
+socket.on('update', d=>{
+ document.getElementById('out').innerText = JSON.stringify(d,null,2);
+});
+</script>
+</body>
+</html>
